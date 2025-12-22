@@ -44,3 +44,7 @@ desktop.ini
 
 # Batch launchers (Contains personal paths)
 launchers/*.bat
+
+# Development/Internal Documentation
+copilot_workflow.md
+USAGE_GUIDE.md
